@@ -6,7 +6,9 @@ import {
   VinylRecordIcon, YoutubeIcon,
 } from 'mochi-icons'
 
-const API = (import.meta.env.VITE_API_URL || 'http://localhost:8787') + '/api'
+// tolerate a VITE_API_URL missing https:// or with a trailing slash
+const base = (import.meta.env.VITE_API_URL || 'http://localhost:8787').trim().replace(/\/+$/, '')
+const API = (/^https?:\/\//.test(base) ? base : `https://${base}`) + '/api'
 
 async function api(path, opts = {}) {
   const token = localStorage.getItem('token')
