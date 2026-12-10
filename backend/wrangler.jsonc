@@ -1,0 +1,16 @@
+{
+  "name": "curated-list-api",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "curated-list",
+      // paste the id printed by `npx wrangler d1 create curated-list`
+      "database_id": "REPLACE_ME",
+      "migrations_dir": "migrations"
+    }
+  ],
+  // set to your Netlify URL in production, e.g. https://your-site.netlify.app
+  "vars": { "ALLOWED_ORIGIN": "*" }
+}

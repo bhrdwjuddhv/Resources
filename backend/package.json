@@ -1,0 +1,16 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test",
+    "db:migrate": "wrangler d1 migrations apply curated-list --local",
+    "db:migrate:remote": "wrangler d1 migrations apply curated-list --remote"
+  },
+  "type": "module",
+  "devDependencies": {
+    "wrangler": "^4.173.1"
+  },
+  "private": true
+}
