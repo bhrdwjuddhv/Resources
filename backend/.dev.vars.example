@@ -1,1 +1,3 @@
 ADMIN_TOKEN=change-me-to-a-long-random-string
+# local only: lets localhost:5173 call the local worker
+ALLOWED_ORIGIN=*
