@@ -6,8 +6,7 @@
     {
       "binding": "DB",
       "database_name": "curated-list",
-      // paste the id printed by `npx wrangler d1 create curated-list`
-      "database_id": "REPLACE_ME",
+      "database_id": "0a1c304f-65a6-4fc9-bf05-c0a59d21b973",
       "migrations_dir": "migrations"
     }
   ],
