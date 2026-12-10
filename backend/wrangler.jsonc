@@ -10,6 +10,6 @@
       "migrations_dir": "migrations"
     }
   ],
-  // set to your Netlify URL in production, e.g. https://your-site.netlify.app
-  "vars": { "ALLOWED_ORIGIN": "*" }
+  // only this site may call the API from a browser (local dev overrides it in .dev.vars)
+  "vars": { "ALLOWED_ORIGIN": "https://storied-concha-daf8d9.netlify.app" }
 }
